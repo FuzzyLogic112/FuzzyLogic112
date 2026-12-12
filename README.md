@@ -1,59 +1,42 @@
-### 王文涛 · TechExplorer
+### 王文涛 · AI Workflow Builder
 
-云计算 / 运维出身，现在主要在做 **AI 工具落地**——把大模型、Agent、自动化工作流接进真实业务里。
+**AI 应用与自动化工作流构建者，聚焦跨境电商运营。**
+AI workflow builder for cross-border e-commerce.
 
----
+我把公开数据、商品评论和运营 SOP 做成可检查的分析、报告与决策支持工具。模型负责整理和生成草稿，数字来自工具计算，改价、上架、投放等关键动作保留人工确认。
 
-#### 📝 我在写什么
+#### 聚焦
 
-在 CSDN 持续写技术博客四年，专注拆解 GitHub 上的开源项目与 AI 工具生态。
+- **跨境电商运营**：Amazon 榜单快照与排名变动、评论/VOC 分析、选品评分、贡献利润测算、Listing 草稿
+- **AI 工作流**：公开数据采集、结构化输出、评测、Excel/报告导出、脱敏公开展示
+- **工具研究与中文写作**：Agent、MCP 与 AI 编码工具的拆解和可复用指南
 
-**[212 篇原创 · 39.9 万访问 · 985 关注 · 2,782 赞 / 2,329 收藏](https://blog.csdn.net/weixin_73134956)**
+#### 精选项目
 
-写得最多的方向：MCP 协议、AI Agent 框架、Browser-Use、Cline、Opencode、开源大模型。专栏《GitHub 热门项目》35 篇。
-
-#### 📚 两本中文指南
-
-| | 说明 |
+| 项目 | 解决什么 |
 |---|---|
-| **[《Claude 红皮书》](https://fuzzylogic112.github.io/claude-red-book/)** | Claude / Claude Code / Claude API 非官方开源中文指南。CLAUDE.md 项目记忆、Skills、Subagents、Hooks、MCP、Plugins，以及「探索 → 计划 → 实现 → 验证 → 交付」的完整工作流 |
-| **[《Codex 蓝皮书》](https://fuzzylogic112.github.io/codex-blue-book/)** | OpenAI Codex 非官方开源中文指南。命令定义、配置字段、沙箱与审批模式全部从 `openai/codex` 源码读出，不是凭记忆写的 |
+| [crossborder-ops-copilot](https://github.com/FuzzyLogic112/crossborder-ops-copilot) | 跨境运营副驾驶：六维度选品评分与硬性淘汰、贡献利润、竞品快照对比、Listing 策略草稿，CLI / MCP / 面板三入口。真实公开数据、估算占位值和虚构演示数据严格分开，不代表真实店铺业绩 |
+| [amzrank-web](https://github.com/FuzzyLogic112/amzrank-web) | Amazon 美/日/德/英公开榜单快照：Playwright 采集、历史对比、Excel 报表与趋势看板；虚构演示数据单独标记 |
+| [ai-intelligence-hub-demo](https://github.com/FuzzyLogic112/ai-intelligence-hub-demo) | n8n 公开数据源采集与 LLM 分析的脱敏静态展示，只含白名单字段和原文链接 |
+| [agentverse-hub](https://github.com/FuzzyLogic112/agentverse-hub) | 中文 AI Skills、MCP、CLI、智能体与工作流索引，带筛选、对比和链接健康核验 |
+| [whiteboard-studio](https://github.com/FuzzyLogic112/whiteboard-studio) | 中文文稿到白板视频的本地流水线：分镜可人工修正，外部服务失败时分级降级并留痕 |
+| [shuangxiugou-guide](https://github.com/FuzzyLogic112/shuangxiugou-guide) | 公开资料证据分级与消费决策工具：来源可追溯、评分可复算、数据完整性校验 |
 
-#### 🔧 精选项目
+#### 开源贡献
 
-| 项目 | 一句话 |
-|---|---|
-| **[SmartOpsDesk](https://github.com/FuzzyLogic112/SmartOpsDesk)** | .NET 8 工单管理系统。工单分类、AI 辅助定级、SLA 时限跟踪、审批流、角色权限，配 SQL Server 与 GitHub Actions CI |
-| **[记住 SafeVault](https://github.com/FuzzyLogic112/remember-Password-Manager)** | 完全离线的 Flutter 密码管理器。SQLCipher AES-256 全盘加密，密钥存于 Android Keystore，零网络权限 |
-| **[xhs-content-workflow](https://github.com/FuzzyLogic112/xhs-content-workflow)** | 内容生产流水线的 Prompt 架构。决策层 / 执行层 / 质检层三层分离，中间用结构化「选题卡」交接——决策阶段的犹豫不会渗进正文 |
-| **[job-hunt-board](https://github.com/FuzzyLogic112/job-hunt-board)** | 给应届生的求职看板。转化漏斗定位卡点、A/B 版回复率对决决定精力配比——**样本不足 10 家时它拒绝给结论** |
-| **[amzrank](https://github.com/FuzzyLogic112/amzrank-web)** | Amazon 榜单抓取 + 趋势看板。Playwright 抓美/日/德/英四站，存历史快照自动算排名变动，推 Supabase 出趋势图 · [在线看板](https://fuzzylogic112.github.io/amzrank-web/) |
-| **[Auto-Data-Pipeline](https://github.com/FuzzyLogic112/Auto-Data-Pipeline)** | GitHub Actions 上的无服务器数据管道，2026 年 5 月上线后一直没停过 |
-| **[secure-pdf-tools](https://github.com/FuzzyLogic112/secure-pdf-tools)** | 基于 WebAssembly 的纯前端 PDF 转换，100% 浏览器本地计算，零上传 |
+- [DeskcommCRM #5989](https://github.com/melgarafael/DeskcommCRM/pull/5989)：LGPD 请求详情标签国际化，补葡语/西班牙语测试与 release 片段，**已合并**。
+- [mcp-hitl-guard #43](https://github.com/harsha6107/mcp-hitl-guard/pull/43)：只读、有界、拒绝宏与外部链接的 XLSX 搜索，虚构样本测试；**已提交，等待维护者 review**。
 
-#### ⚙️ 在用的东西
+#### 写作
 
-**云与运维** 阿里云 ECS / OSS / SLB · Linux · Nginx · Docker · SSL 与域名配置 · GitHub Actions CI/CD
-**语言** Python · TypeScript · Dart · Java · C# · JavaScript
-**AI** Claude / Claude Code · Gemini · Agent 与工作流编排 · Prompt 工程
-**跨境** Shopify · TikTok Ads · 海外社媒运营
+- [《Claude 红皮书》](https://fuzzylogic112.github.io/claude-red-book/)：Claude / Claude Code / Claude API 非官方中文指南，围绕项目记忆、Skills、Subagents、Hooks、MCP 与交付工作流。
+- [《Codex 蓝皮书》](https://fuzzylogic112.github.io/codex-blue-book/)：OpenAI Codex 非官方中文指南，命令、配置、沙箱与审批模式对照公开源码整理。
+- CSDN 上持续拆解开源项目与 AI 工具。
 
-**持证**：阿里云云计算 ACA · 人工智能高级训练师（阿里云）
-**竞赛**：全国大学生技术创新创业大赛 一等奖
+#### 常用工具
 
-#### 🤖 关于我怎么做项目
+Python · Playwright · GitHub Actions · Excel/CSV · n8n · Dify/RAG · DeepSeek 与 LangChain 的项目级使用 · Markdown 文档与静态站
 
-2025 年 12 月起，9 个月自建了 21 个项目，跨六种语言。
+#### 工作方式
 
-**这些项目的代码主要由 AI 编码工具生成，我负责想清楚要做什么、怎么拆模块、验收标准是什么。** 我把这句话写在这里，是因为面试里我也这么说——藏着掖着被问出来才是问题。
-
-我正在补的是读代码的能力，方式是拿自己的项目逐段精读，读懂一块就写一篇博客。
-
-#### 💼 求职中
-
-2027 届 · 计算机科学与技术 · 大四在读，可实习
-
-方向：**跨境电商技术 / AI 工具落地 / 技术支持与 IT 运维**
-坐标：南昌，也接受深圳 / 广州 / 厦门 / 杭州
-
-📮 wangwentao511@163.com
+我使用 AI 编码工具辅助实现，本人负责问题定义、需求拆解、数据口径、验收标准、测试和结果复核。项目 README 会标明真实数据、估算值、虚构样本、已验证结果和仍存在的限制；没有验证过的，不写成已完成。
