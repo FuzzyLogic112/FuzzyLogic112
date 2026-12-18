@@ -11,14 +11,14 @@ I build tools for e-commerce research, review analysis and pricing decisions.
 
 | 项目 | 可以验证的问题 |
 |---|---|
-| [XBorder · 运营工作台](https://github.com/FuzzyLogic112/xborder-workbench-demo) | 广告带来的订单赚钱吗？切换供应商，比较交期和利润，导出复核单。 |
+| [XBorder · 运营工作台](https://github.com/FuzzyLogic112/xborder-workbench-demo) | 从选品到上架准备有哪些步骤？比较报价、起草 Listing、准备套图，再核对广告利润。 |
 | [Review AI · 评论分析](https://github.com/FuzzyLogic112/review-ai-case-study) | 哪些差评值得先处理？从评论编号追溯到商品改进建议和英文文案。 |
 | [Ops Copilot · 选品与定价](https://github.com/FuzzyLogic112/crossborder-ops-copilot) | 运费上涨后还能达到目标利润吗？用网页、CLI 或 MCP 复算。 |
 | [AMZRank · 榜单监测](https://github.com/FuzzyLogic112/amzrank-web) | 排名回升是反弹还是持续增长？切换比较日期，核对三天的变化。 |
 
 [![XBorder 工作台演示，使用虚构数据](https://raw.githubusercontent.com/FuzzyLogic112/xborder-workbench-demo/main/preview.png)](https://fuzzylogic112.github.io/xborder-workbench-demo/)
 
-**试一个决策**　选择旅行收纳包。售价不变时，换供应商可让样本贡献利润从 −$85.80 变为 $46.20，代价是交期增加 7 天。以上均为虚构样本。
+**试一次完整流程**　点击「运行全链路」，查看虚构随行杯的调研与供应商报价，再选择「生成产品套图」。[生图工坊](https://fuzzylogic112.github.io/xborder-workbench-demo/#/studio) 支持六种预生成镜头回放和 ZIP 下载。
 
 ## 工程与评测
 
