@@ -37,6 +37,7 @@ I build tools for e-commerce operations and visual storytelling.
 
 ## 开源贡献
 
+- [KubeMask #127](https://github.com/wonderg/kubemask/pull/127)：为 `kubemask ask` 接入 DeepSeek，补齐模型参数、错误处理和离线测试，**已合并**。
 - [DeskcommCRM #5989](https://github.com/melgarafael/DeskcommCRM/pull/5989)：LGPD 请求详情标签国际化，补葡语/西班牙语测试与 release 片段，**已合并**。
 - [mcp-hitl-guard #43](https://github.com/harsha6107/mcp-hitl-guard/pull/43)：只读、有界、拒绝宏与外部链接的 XLSX 搜索，虚构样本测试；**已合并**。
 
