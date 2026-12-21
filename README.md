@@ -44,9 +44,10 @@ I build tools for e-commerce operations, video editing and everyday tasks in the
 | [Aletheore #1928](https://github.com/Aletheore/Aletheore/pull/1928) | 增加 `verify --json`，让 CI 能逐条读取引用校验结果，保留默认文本输出和退出码。 |
 | [mcp-hitl-guard #43](https://github.com/harsha6107/mcp-hitl-guard/pull/43) | 增加只读 XLSX 搜索，限制工作表和行的读取范围，拒绝宏和外部链接。 |
 | [DeskcommCRM #5989](https://github.com/melgarafael/DeskcommCRM/pull/5989) | 让 LGPD 请求详情标签跟随界面语言，补充葡萄牙语和西班牙语测试。 |
-| [Sharkode #58](https://github.com/challmy/Sharkode/pull/58) | 对齐中英文贡献指南，说明如何报告连接问题并避免公开 IP 地址和网络名称。 |
+| [Sharkode #58](https://github.com/challmy/Sharkode/pull/58) | 对齐中英文贡献指南，说明如何报告连接问题并避免公开 IP 地址和网络名称；获[中英文贡献者名单署名](https://github.com/challmy/Sharkode#community-contributors)。 |
+| [Ridgehop #281](https://github.com/Joaquincuevas/ridgehop/pull/281) | 新增[简体中文贡献指南](https://github.com/Joaquincuevas/ridgehop/blob/main/CONTRIBUTING.zh-CN.md)，从英文指南加入语言切换入口，获[更新日志署名](https://github.com/Joaquincuevas/ridgehop/blob/main/CHANGELOG.md#unreleased)。 |
 
-**已提交，尚未合并**（2026-12-20） · [sqlite-utils 的行数限制修复](https://github.com/simonw/sqlite-utils/pull/1082) · [Remotion 的 Three.js 渲染配置说明](https://github.com/remotion-dev/remotion/pull/14260) · [Ridgehop 中文贡献指南](https://github.com/Joaquincuevas/ridgehop/pull/281) · [查看实时 PR 状态](https://github.com/search?q=is%3Apr+is%3Apublic+author%3AFuzzyLogic112+-user%3AFuzzyLogic112&type=pullrequests)
+**已提交，尚未合并**（2026-12-20） · [sqlite-utils 的行数限制修复](https://github.com/simonw/sqlite-utils/pull/1082) · [Remotion 的 Three.js 渲染配置说明](https://github.com/remotion-dev/remotion/pull/14260) · [查看实时 PR 状态](https://github.com/search?q=is%3Apr+is%3Apublic+author%3AFuzzyLogic112+-user%3AFuzzyLogic112&type=pullrequests)
 
 **功能提案** · [多智能体任务交接 #85](https://github.com/ldjx7/multi-agent-account-manager/issues/85)，让接手的智能体知道哪些步骤已完成、哪些操作需要批准。
 
